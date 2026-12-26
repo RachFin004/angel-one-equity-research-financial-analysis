@@ -395,26 +395,4 @@ P**rimary reference materials:**
 \- Angel One Limited – Annual Reports and Corporate Disclosures.
 
 \- Published financial statements of selected peer companies.
-## Power BI Dashboard Preview
-
-### 1. Investment Snapshot
-![Investment Snapshot](PowerBI/Dashboard/Investment%20Snapshot.png)
-
-### 2. Financial Performance
-![Financial Performance](PowerBI/Dashboard/Financial%20Performance.png)
-
-### 3. Balance Sheet & Liquidity
-![Balance Sheet](PowerBI/Dashboard/Balance%20Sheet%20%26%20Liquidity.png)
-
-### 4. Cash Flow Analysis
-![Cash Flow](PowerBI/Dashboard/Cash%20Flow%20Analysis.png)
-
-### 5. Peer Benchmarking
-![Peer Benchmarking](PowerBI/Dashboard/Peer%20Benchmarking.png)
-
-### 6. Valuation Dashboard
-![Valuation Dashboard](PowerBI/Dashboard/Valuation%20Dashboard.png)
-
-
- documents have been finalised.\*
 
