@@ -396,6 +396,26 @@ P**rimary reference materials:**
 
 \- Published financial statements of selected peer companies.
 
+## Power BI Dashboard Preview
+
+### 1. Investment Snapshot
+![Investment Snapshot](PowerBI/Dashboard/01_Investment_Snapshot.png)
+
+### 2. Financial Performance
+![Financial Performance](PowerBI/Dashboard/02_Financial_Performance.png)
+
+### 3. Balance Sheet & Liquidity
+![Balance Sheet](PowerBI/Dashboard/03_Balance_Sheet_Liquidity.png)
+
+### 4. Cash Flow Analysis
+![Cash Flow](PowerBI/Dashboard/04_Cash_Flow_Analysis.png)
+
+### 5. Peer Benchmarking
+![Peer Benchmarking](PowerBI/Dashboard/05_Peer_Benchmarking.png)
+
+### 6. Valuation Dashboard
+![Valuation Dashboard](PowerBI/Dashboard/06_Valuation_Dashboard.png)
+
 \- Historical market and financial data used in the analytical model.
 
 
